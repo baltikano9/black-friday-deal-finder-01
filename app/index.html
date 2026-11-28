@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lowball · Black Friday deals, honestly graded</title>
+<meta name="description" content="32 Black Friday and Cyber Monday deals, each price checked on 28 Nov 2026 and graded: new low, strong price, routine sale or inflated.">
+<meta name="theme-color" content="#0c0e19">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="#/" aria-label="Lowball home">
+    <span class="brand-mark" aria-hidden="true">L</span>
+    <span class="brand-word">Lowball</span>
+  </a>
+  <p class="brand-tag">Black Friday deals, <em>honestly graded</em></p>
+  <dl class="tally" id="tally"></dl>
+</header>
+
+<main id="app" tabindex="-1">
+  <section class="finder" id="finder" aria-label="Find a deal">
+    <div class="controls">
+      <label class="search">
+        <span class="sr-only">Search deals</span>
+        <input id="q" type="search" placeholder="Search 32 deals: “OLED”, “Walmart”, “headphones”…" autocomplete="off">
+      </label>
+      <label class="pick"><span>Store</span><select id="store"></select></label>
+      <label class="pick"><span>Discount</span><select id="min"></select></label>
+      <label class="pick"><span>Sort by</span><select id="sort"></select></label>
+    </div>
+    <div class="chips" id="cats" role="group" aria-label="Category"></div>
+    <div class="chips verdicts" id="sigs" role="group" aria-label="Verdict"></div>
+    <div class="resultbar">
+      <p id="count" aria-live="polite"></p>
+      <button type="button" id="reset" class="linkish">Clear filters</button>
+    </div>
+    <ol class="grid" id="grid"></ol>
+    <noscript><p class="empty">Lowball needs JavaScript to list and filter its 32 checked deals. Every deal, its store link and the evidence behind its verdict are in this site’s data.js.</p></noscript>
+  </section>
+  <section class="detail" id="detail" hidden></section>
+</main>
+
+<footer class="foot">
+  <p>Every price was read on <strong>28 Nov 2026, 09:36–09:42 JST</strong>, either from the store’s own page (Dell, Therabody) or from Tom’s Guide’s Black Friday roundup, which names each store. Verdicts are based on dated earlier prices in Slickdeals posts. Prices change fast on Black Friday, so confirm at the store before you buy. Lowball earns nothing from these links.</p>
+</footer>
+</body>
+</html>
